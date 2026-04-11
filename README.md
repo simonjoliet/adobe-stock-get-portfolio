@@ -1,3 +1,5 @@
+Note: this in now retired; please refer to https://github.com/simonjoliet/get-stock-inventory
+
 # Adobe Stock Portfolio Scraper
 
 ## Overview
